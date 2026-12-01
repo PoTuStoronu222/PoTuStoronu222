@@ -8,6 +8,8 @@
 [![Звёзды DNS Manager](https://img.shields.io/github/stars/PoTuStoronu222/DNS-Manager?style=for-the-badge&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B&color=168a4a)](https://github.com/PoTuStoronu222/DNS-Manager/stargazers)
 ![Просмотры профиля](https://komarev.com/ghpvc/?username=PoTuStoronu222&label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B&color=168a4a&style=for-the-badge)
 
+[![Поддержать автора](https://img.shields.io/badge/Поддержать_автора-CloudTips-168a4a?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://pay.cloudtips.ru/p/4b34af49)
+
 </div>
 
 ### 🌿 DNS Manager
